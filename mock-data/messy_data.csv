@@ -1,0 +1,6 @@
+lead_date,client_name,contact_email,phone,company_name,location,source,remarks
+2026-05-13,Amit Sharma,amit@gmail.com; amit.work@gmail.com,+91-9988776655,Sharma & Co,Mumbai,leads_on_demand,Interested in 3BHK flat
+2026-05-13,David Miller,,,Miller Ltd,New York,invalid_source,No contact details at all (Should be skipped!)
+2026-05-14,,rakesh.kumar@yahoo.com,9876543210,,Delhi,eden_park,Name is missing but email and phone are present
+2026-05-14,Unknown,,,Secret Inc,London,,No contact info again (Should be skipped!)
+2026-05-15,Pooja Verma,pooja@verma.com,+91-8877665544; +91-7766554433,Verma Web,Pune,eden_park,Wants possession by Dec 2026

@@ -1,0 +1,5 @@
+created_time,full_name,email,phone_number,company_name,city,state,user_notes
+2026-05-13 14:20:48,John Doe,john.doe@example.com,+919876543210,GrowEasy,Mumbai,Maharashtra,Client asking to reschedule demo
+2026-05-13 14:25:30,Sarah Johnson,sarah.johnson@example.com,+919876543211,Tech Solutions,Bangalore,Karnataka,Person was busy. will try again next week. Secondary phone is +919000011111
+2026-05-14 09:15:22,Rajesh Patel,rajesh.patel@example.com,,Startup Inc,Delhi,Delhi,Not interested in our services
+2026-05-14 10:30:00,Priya Singh,priya.singh@example.com,+919876543213,Enterprise Corp,Pune,Maharashtra,Deal closed. Onboarding in progress

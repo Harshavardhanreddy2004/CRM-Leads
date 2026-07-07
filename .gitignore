@@ -1,0 +1,34 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Local configurations and secret keys
+.env
+**/.env
+.env*.local
+
+# Next.js build output
+.next/
+**/.next/
+
+# TypeScript build output
+dist/
+**/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Temporary test/debug scripts
+test-models.js
+backend/test-models.js
+backend/test-gemini.js
+backend/test-bearer.js
+backend/test-vertex.js
+backend/run-messy-test.js
